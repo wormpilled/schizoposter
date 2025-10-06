@@ -1,0 +1,18 @@
+#!/bin/sh
+
+# --- PATHS ---
+# The absolute path to your Obsidian vault
+VAULT_PATH="$HOME/Obsidian/MyVault"
+
+# The name of your Obsidian vault
+VAULT_NAME="MyVault"
+
+# --- DMENU SETTINGS (Optional) ---
+# You can override the default dmenu settings here
+# DMENU_FONT="monospace-19"
+# DMENU_LINES=20
+
+# --- COLOR SCHEMES (Optional) ---
+# DMENU_FG1="#ffffff"; DMENU_BG1="#000000"; DMENU_SEL_FG1="#088C59"; DMENU_SEL_BG1="#03311C" # Title
+# DMENU_FG2="#000000"; DMENU_BG2="#FFD700"; DMENU_SEL_FG2="#ffffff"; DMENU_SEL_BG2="#A36F00" # Category
+# DMENU_FG3="#ffffff"; DMENU_BG3="#1C1C3A"; DMENU_SEL_FG3="#FFD700"; DMENU_SEL_BG3="#303060" # Type
